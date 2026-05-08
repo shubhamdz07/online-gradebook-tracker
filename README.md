@@ -1,5 +1,5 @@
-# Grade Bank Tracker
-The app will be available at **http://localhost:3000**
+# Grade Book Tracker
+
 A full-stack, web-based academic grading system with version-controlled grading schemes, audit trails, automated reporting, and role-based access control.
 
 ## Features
@@ -120,7 +120,7 @@ npm install
 npm run dev
 ```
 
-The app will be available at **http://localhost:3000**
+
 
 ## Demo Accounts
 
